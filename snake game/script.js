@@ -36,7 +36,6 @@
         let block=document.createElement("div");
         block.classList.add("blocks");
         board.appendChild(block);
-        block.innerText=`${row}-${col}`;
         blocks[`${row}-${col}`]=block;
     }
  }
